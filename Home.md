@@ -29,10 +29,12 @@ Add the data in cache and DB with 0 points.
 Further adding same emailID will not be successful as user already exists.
 http://localhost:8080/add?firstName=Tk&lastName=Kul&email=tk1@gmail.com
 
+
 2. /listAllUsers
 
 List All user information from DB
 http://localhost:8080/listAllUsers
+
 
 3. /transfer
 
@@ -42,6 +44,7 @@ Action 'remove' will result in delete of amount if sufficient points are there, 
 Action 'add' will add the amount of points to user profile and update cache and DB.
 Both operations also update Transfer table with '0' as remove and '1' as add with amount as next entry
 http://localhost:8080/transfer?email=tk1@gmail.com&action=add&amount=5
+
 
 4. /listTransfer
 
