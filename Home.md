@@ -8,7 +8,7 @@ Schema file: schema-hsqldb.sql
 
 Dependency: javax.mail for email validation
 
-Caching
+Caching: Using two caches for faster lookup
 1. cache: emailId -> amount
 2. transferCache: emailId -> List of steps where 0 is remove, 1 is add followed by amount (E.g 1,10,0,5 = Add 10, Remove 5)
 
