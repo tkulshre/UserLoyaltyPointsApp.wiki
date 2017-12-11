@@ -2,7 +2,7 @@
 
 Framwork: Spring Boot
 
-DB: HSQLDB - Using In-memory Relational database at the moment
+DB: HSQLDB - Using In-memory Relational database
 
 Schema file: schema-hsqldb.sql
 
