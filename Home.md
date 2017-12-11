@@ -1,4 +1,4 @@
-Welcome to the UserLoyaltyPointsApp wiki!
+# Welcome to the UserLoyaltyPointsApp wiki!
 
 Framwork: Spring Boot
 
